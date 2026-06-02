@@ -1,0 +1,6 @@
+{
+  "name": "Ages",
+  "description": "Calculate your precise age in years, months, days, astrological elements, and milestones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
